@@ -208,7 +208,7 @@
             "name": "Where is teamX headquartered and how can organizations engage a delivery squad?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "teamX is headquartered in Dubai, United Arab Emirates, serving enterprises across the GCC and globally. Organizations can model projected ROI in the interactive simulator or schedule an executive architecture briefing directly with the Dubai Principal Architecture desk."
+              "text": "teamX is headquartered in Dubai, United Arab Emirates, serving enterprises across the GCC and globally. Organizations can schedule an executive architecture briefing directly with the Dubai Principal Architecture desk."
             }
           }
         ]
@@ -309,59 +309,6 @@
       background: radial-gradient(circle at 88% 12%, #0D56A6 0%, #062348 45%, #030A16 100%);
     }
 
-    /* Precision Swiss Hairline Range Input */
-    input[type="range"].swiss-slider {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 100%;
-      height: 4px;
-      background: #DDE4EE;
-      border-radius: 2px;
-      outline: none;
-    }
-
-    input[type="range"].swiss-slider::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 16px;
-      height: 16px;
-      border-radius: 3px;
-      background: #0A4D96;
-      border: 2px solid #FFFFFF;
-      box-shadow: 0 0 0 1px #0A4D96;
-      cursor: pointer;
-      transition: transform 0.12s ease, background-color 0.15s ease;
-    }
-
-    input[type="range"].swiss-slider::-webkit-slider-thumb:hover {
-      transform: scale(1.12);
-      background: #1B75D0;
-      box-shadow: 0 0 0 1px #1B75D0;
-    }
-
-    input[type="range"].swiss-slider::-moz-range-thumb {
-      width: 16px;
-      height: 16px;
-      border-radius: 3px;
-      background: #0A4D96;
-      border: 2px solid #FFFFFF;
-      box-shadow: 0 0 0 1px #0A4D96;
-      cursor: pointer;
-    }
-
-    /* Subtle bar transition */
-    .metric-bar {
-      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    /* Custom subtle cool-slate grid texture for hero telemetry panel */
-    .swiss-grid-bg {
-      background-image:
-        linear-gradient(to right, rgba(221, 228, 238, 0.55) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(221, 228, 238, 0.55) 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
-
     /* Clean Geometric teamX Wordmark Typography */
     .teamx-wordmark {
       font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
@@ -404,12 +351,11 @@
           <span class="font-mono text-[10.5px] font-medium tracking-wider text-[#4B5B73] uppercase">DUBAI • UAE</span>
         </div>
       </div>
-
-      <!-- Center: Section Jump Links (Solutions, ROI, Consulting) -->
+      <!-- Center: Section Jump Links (AI Agent, Consulting, FAQ) -->
       <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-[#4B5B73]">
-        <a href="#verticals" class="hover:text-[#0A1324] transition-colors">Solutions</a>
-        <a href="#simulator" class="hover:text-[#0A1324] transition-colors">ROI</a>
+        <a href="#verticals" class="hover:text-[#0A1324] transition-colors">AI Agent</a>
         <a href="#methodology" class="hover:text-[#0A1324] transition-colors">Consulting</a>
+        <a href="#faq" class="hover:text-[#0A1324] transition-colors">FAQ</a>
       </nav>
 
       <!-- Right: Primary CTA + Mobile Menu Toggle -->
@@ -432,12 +378,11 @@
         </button>
       </div>
     </div>
-
-    <!-- Mobile Navigation Drawer (Solutions, ROI, Consulting) -->
+    <!-- Mobile Navigation Drawer (AI Agent, Consulting, FAQ) -->
     <div id="mobile-nav" class="hidden lg:hidden border-t border-[#DDE4EE] bg-[#F8FAFC] px-4 py-3 space-y-2">
-      <a href="#verticals" onclick="toggleMobileNav()" class="block py-1.5 text-[13px] font-medium text-[#0A1324]">Solutions</a>
-      <a href="#simulator" onclick="toggleMobileNav()" class="block py-1.5 text-[13px] font-medium text-[#0A1324]">ROI</a>
+      <a href="#verticals" onclick="toggleMobileNav()" class="block py-1.5 text-[13px] font-medium text-[#0A1324]">AI Agent</a>
       <a href="#methodology" onclick="toggleMobileNav()" class="block py-1.5 text-[13px] font-medium text-[#0A1324]">Consulting</a>
+      <a href="#faq" onclick="toggleMobileNav()" class="block py-1.5 text-[13px] font-medium text-[#0A1324]">FAQ</a>
     </div>
   </header>
 
@@ -446,156 +391,65 @@
   <!-- ===================================================================== -->
   <div id="main-content">
   <section id="overview" aria-labelledby="hero-heading" class="border-b border-[#DDE4EE] bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pt-12 lg:pb-14">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 lg:pt-16 lg:pb-18 text-center">
 
-      <!-- Two-Column Swiss-Grid Overview & Telemetry -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+      <!-- Centered Executive Positioning & Quick Sector Jump -->
+      <div class="flex flex-col items-center space-y-8">
+        <div class="space-y-4">
+          <h1 id="hero-heading" class="font-display text-[32px] sm:text-[40px] lg:text-[46px] font-semibold tracking-[-0.025em] leading-[1.14] text-[#0A1324]">
+            Data. Technology.<br />
+            <span class="text-[#07264D]">Impact</span> <span class="text-[#0A4D96]">at scale.</span>
+          </h1>
 
-        <!-- Left Column (7 cols): Executive Positioning & Quick Sector Jump -->
-        <div class="lg:col-span-7 flex flex-col justify-between space-y-7 pt-1">
-          <div class="space-y-4">
-            <h1 id="hero-heading" class="font-display text-[30px] sm:text-[36px] lg:text-[40px] font-semibold tracking-[-0.025em] leading-[1.14] text-[#0A1324]">
-              Data. Technology.<br />
-              <span class="text-[#07264D]">Impact</span> <span class="text-[#0A4D96]">at scale.</span>
-            </h1>
+          <p class="text-[14.5px] sm:text-[16px] text-[#4B5B73] leading-[1.6] max-w-2xl mx-auto">
+            <strong class="font-semibold text-[#0A1324]">teamX</strong> combines data, technology and domain expertise to help organizations solve complex business challenges, improve operational efficiency and create measurable impact at scale. Our focus on <span class="text-[#0A1324] font-medium">Retail</span>, <span class="text-[#0A1324] font-medium">E-commerce</span> and <span class="text-[#0A1324] font-medium">Aviation</span>.
+          </p>
+        </div>
 
-            <p class="text-[14px] sm:text-[15px] text-[#4B5B73] leading-[1.58] max-w-2xl">
-              <strong class="font-semibold text-[#0A1324]">teamX</strong> combines data, technology and domain expertise to help organizations solve complex business challenges, improve operational efficiency and create measurable impact at scale. Our focus on <span class="text-[#0A1324] font-medium">Retail</span>, <span class="text-[#0A1324] font-medium">E-commerce</span> and <span class="text-[#0A1324] font-medium">Aviation</span>.
-            </p>
+        <!-- Quick Sector Filter Pills + Institutional Baseline Strip -->
+        <div class="w-full space-y-7 pt-1">
+          <div>
+            <div class="eyebrow mb-3">SELECT DOMAIN ARCHITECTURE TO EXPLORE</div>
+            <div class="flex flex-wrap items-center justify-center gap-2.5" id="hero-sector-pills">
+              <button onclick="jumpToVertical('retail')"
+                      class="hero-pill px-3.5 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#0A4D96] bg-[#0A4D96] text-white transition-colors"
+                      data-sector="retail">
+                01 • Retail
+              </button>
+              <button onclick="jumpToVertical('ecommerce')"
+                      class="hero-pill px-3.5 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] hover:border-[#0A4D96]/50 transition-colors"
+                      data-sector="ecommerce">
+                02 • E-commerce
+              </button>
+              <button onclick="jumpToVertical('aviation')"
+                      class="hero-pill px-3.5 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] hover:border-[#0A4D96]/50 transition-colors"
+                      data-sector="aviation">
+                03 • Aviation
+              </button>
+            </div>
           </div>
 
-          <!-- Quick Sector Filter Pills + Primary Actions -->
-          <div class="space-y-5 pt-2">
+          <!-- Institutional Baseline Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 border-t border-[#DDE4EE] max-w-2xl mx-auto">
             <div>
-              <div class="eyebrow mb-2.5">SELECT DOMAIN ARCHITECTURE TO EXPLORE</div>
-              <div class="flex flex-wrap items-center gap-2" id="hero-sector-pills">
-                <button onclick="jumpToVertical('retail')"
-                        class="hero-pill px-3 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#0A4D96] bg-[#0A4D96] text-white transition-colors"
-                        data-sector="retail">
-                  01 • Retail
-                </button>
-                <button onclick="jumpToVertical('ecommerce')"
-                        class="hero-pill px-3 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] hover:border-[#0A4D96]/50 transition-colors"
-                        data-sector="ecommerce">
-                  02 • E-commerce
-                </button>
-                <button onclick="jumpToVertical('aviation')"
-                        class="hero-pill px-3 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] hover:border-[#0A4D96]/50 transition-colors"
-                        data-sector="aviation">
-                  03 • Aviation
-                </button>
-              </div>
+              <div class="eyebrow">HEADQUARTERS</div>
+              <div class="mt-1 text-[13.5px] font-semibold text-[#0A1324]">Dubai, UAE</div>
+              <div class="text-[11.5px] text-[#4B5B73]">GCC &amp; Global Delivery</div>
             </div>
-
-            <!-- Institutional Baseline Strip -->
-            <div class="grid grid-cols-3 gap-4 pt-5 border-t border-[#DDE4EE]">
-              <div>
-                <div class="eyebrow">HEADQUARTERS</div>
-                <div class="mt-1 text-[13px] font-semibold text-[#0A1324]">Dubai, UAE</div>
-                <div class="text-[11.5px] text-[#4B5B73]">GCC &amp; Global Delivery</div>
-              </div>
-              <div>
-                <div class="eyebrow">CORE VERTICALS</div>
-                <div class="mt-1 text-[13px] font-semibold text-[#0A1324]">3 Specialized</div>
-                <div class="text-[11.5px] text-[#4B5B73]">Retail • E-comm • Aviation</div>
-              </div>
-              <div>
-                <div class="eyebrow">ARCHITECTURE</div>
-                <div class="mt-1 font-mono text-[12.5px] font-semibold text-[#0A4D96]">CLOUD-NATIVE</div>
-                <div class="text-[11.5px] text-[#4B5B73]">Real-Time Data &amp; AI</div>
-              </div>
+            <div>
+              <div class="eyebrow">CORE VERTICALS</div>
+              <div class="mt-1 text-[13.5px] font-semibold text-[#0A1324]">3 Specialized</div>
+              <div class="text-[11.5px] text-[#4B5B73]">Retail • E-comm • Aviation</div>
+            </div>
+            <div>
+              <div class="eyebrow">ARCHITECTURE</div>
+              <div class="mt-1 font-mono text-[13px] font-semibold text-[#0A4D96]">CLOUD-NATIVE</div>
+              <div class="text-[11.5px] text-[#4B5B73]">Real-Time Data &amp; AI</div>
             </div>
           </div>
         </div>
-
-        <!-- Right Column (5 cols): Live Enterprise Telemetry & Impact Snapshot -->
-        <div class="lg:col-span-5">
-          <div class="h-full rounded-[6px] border border-[#DDE4EE] bg-[#F8FAFC] swiss-grid-bg p-5 sm:p-6 flex flex-col justify-between">
-            <!-- Top Card Header -->
-            <div class="flex items-center justify-between pb-4 border-b border-[#DDE4EE]">
-              <div>
-                <div class="eyebrow">SOLUTIONS TELEMETRY • AURADROP &amp; HIVEDOCS</div>
-                <div class="text-[15px] font-semibold text-[#0A1324] mt-0.5">Production Delivery Snapshot</div>
-              </div>
-              <span class="font-mono text-[11px] px-2 py-0.5 rounded-[4px] bg-white border border-[#DDE4EE] text-[#07264D] font-medium">
-                v2026.4-DXB
-              </span>
-            </div>
-
-            <!-- 3 Key KPI Metrics Aligned to AuraDrop & HiveDocs -->
-            <div class="grid grid-cols-3 gap-3 my-5">
-              <div class="bg-white border border-[#DDE4EE] rounded-[5px] p-3">
-                <div class="eyebrow">SELL-THROUGH</div>
-                <div class="mt-1.5 font-display text-[20px] sm:text-[22px] font-semibold text-[#0A1324] tabular-nums">+28.4%</div>
-                <div class="mt-1 inline-flex items-center text-[11px] font-mono font-medium text-[#0D9488]">
-                  ▲ AuraDrop Lift
-                </div>
-              </div>
-
-              <div class="bg-white border border-[#DDE4EE] rounded-[5px] p-3">
-                <div class="eyebrow">RE-KEYING CUT</div>
-                <div class="mt-1.5 font-display text-[20px] sm:text-[22px] font-semibold text-[#0A1324] tabular-nums">-88.0%</div>
-                <div class="mt-1 inline-flex items-center text-[11px] font-mono font-medium text-[#0D9488]">
-                  ✓ HiveDocs OCR
-                </div>
-              </div>
-
-              <div class="bg-white border border-[#DDE4EE] rounded-[5px] p-3">
-                <div class="eyebrow">SLA &amp; GO-LIVE</div>
-                <div class="mt-1.5 font-display text-[20px] sm:text-[22px] font-semibold text-[#0A4D96] tabular-nums">5 Wks</div>
-                <div class="mt-1 inline-flex items-center text-[11px] font-mono font-medium text-[#07264D]">
-                  99.5%–99.9% SLA
-                </div>
-              </div>
-            </div>
-
-            <!-- Crisp SVG Analytical Sparkline & Sector Throughput Chart -->
-            <div class="bg-white border border-[#DDE4EE] rounded-[5px] p-4 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[12px] font-semibold text-[#0A1324]">Automation &amp; Allocation Velocity Index</span>
-                <div class="flex items-center gap-3 text-[10.5px] font-mono">
-                  <span class="flex items-center gap-1 text-[#4B5B73]"><span class="w-2 h-2 bg-[#07264D] inline-block"></span>Manual / Batch</span>
-                  <span class="flex items-center gap-1 text-[#0A1324] font-medium"><span class="w-2 h-2 bg-[#0A4D96] inline-block"></span>teamX Stack</span>
-                </div>
-              </div>
-
-              <!-- Crisp SVG Chart -->
-              <svg viewBox="0 0 360 110" class="w-full h-28 overflow-visible" role="img" aria-label="Enterprise performance improvement curve">
-                <line x1="0" y1="20" x2="360" y2="20" stroke="#DDE4EE" stroke-width="1" stroke-dasharray="3 3" />
-                <line x1="0" y1="55" x2="360" y2="55" stroke="#DDE4EE" stroke-width="1" stroke-dasharray="3 3" />
-                <line x1="0" y1="90" x2="360" y2="90" stroke="#DDE4EE" stroke-width="1" />
-
-                <polyline fill="none" stroke="#07264D" stroke-width="2"
-                  points="10,82 70,79 130,76 190,74 250,71 310,69 350,68" />
-
-                <polygon fill="rgba(10, 77, 150, 0.10)"
-                  points="10,82 70,68 130,52 190,41 250,29 310,19 350,14 350,90 10,90" />
-                <polyline fill="none" stroke="#0A4D96" stroke-width="2.5"
-                  points="10,82 70,68 130,52 190,41 250,29 310,19 350,14" />
-
-                <circle cx="70" cy="68" r="3" fill="#FFFFFF" stroke="#0A4D96" stroke-width="2" />
-                <circle cx="130" cy="52" r="3" fill="#FFFFFF" stroke="#0A4D96" stroke-width="2" />
-                <circle cx="190" cy="41" r="3" fill="#FFFFFF" stroke="#0A4D96" stroke-width="2" />
-                <circle cx="250" cy="29" r="3" fill="#FFFFFF" stroke="#0A4D96" stroke-width="2" />
-                <circle cx="310" cy="19" r="3" fill="#FFFFFF" stroke="#0A4D96" stroke-width="2" />
-                <circle cx="350" cy="14" r="6" fill="#3898EC" fill-opacity="0.25" />
-                <circle cx="350" cy="14" r="3.5" fill="#1B75D0" />
-
-                <text x="10" y="105" font-family="JetBrains Mono, monospace" font-size="9" fill="#8796AB">Q1</text>
-                <text x="122" y="105" font-family="JetBrains Mono, monospace" font-size="9" fill="#8796AB">Q2</text>
-                <text x="242" y="105" font-family="JetBrains Mono, monospace" font-size="9" fill="#8796AB">Q3</text>
-                <text x="334" y="105" font-family="JetBrains Mono, monospace" font-size="9" fill="#0A1324" font-weight="600">Q4</text>
-              </svg>
-
-              <div class="pt-2 border-t border-[#DDE4EE] flex items-center justify-between text-[11px] text-[#4B5B73]">
-                <span>Benchmarked across AuraDrop &amp; HiveDocs deployments</span>
-                <span class="font-mono text-[#0D9488] font-medium">-93.3% Intake Time</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
+
     </div>
   </section>
 
@@ -695,167 +549,29 @@
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 3. INTERACTIVE SCALE & ROI ESTIMATOR ("IMPACT AT SCALE CALCULATOR")   -->
+  <!-- 3. FULL-WIDTH EXECUTIVE BRAND SHOWCASE VIDEO (MUTED / AUTOPLAY)       -->
   <!-- ===================================================================== -->
-  <section id="simulator" class="border-b border-[#DDE4EE] bg-[#F8FAFC]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#DDE4EE]">
-        <div>
-          <div class="eyebrow">QUANTITATIVE MODELING • ROI &amp; THROUGHPUT</div>
-          <h2 class="font-display text-[22px] sm:text-[24px] font-semibold tracking-[-0.02em] text-[#0A1324] mt-1">
-            Impact at Scale Simulator
-          </h2>
-        </div>
-        <p class="text-[13.5px] text-[#4B5B73] max-w-md">
-          Model projected efficiency gains, operational cost savings, and pipeline latency reduction tailored to your enterprise volume.
-        </p>
-      </div>
+  <section id="showcase" aria-label="teamX Executive Showcase Video" class="border-b border-[#DDE4EE] bg-[#030A16] relative overflow-hidden">
+    <div class="w-full relative">
+      <video
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        src="./teamx-showcase.mp4"
+        class="w-full h-auto max-h-[720px] block object-cover"
+      >
+        Your browser does not support the HTML5 video tag.
+      </video>
 
-      <div class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-        <!-- Left Input Controls Card (#FFFFFF) -->
-        <div class="lg:col-span-6 bg-white border border-[#DDE4EE] rounded-[6px] p-5 sm:p-6 flex flex-col justify-between space-y-6">
-          <div class="space-y-5">
-            <!-- Sector Selector -->
-            <div>
-              <label class="eyebrow block mb-2">1. SELECT OPERATING VERTICAL</label>
-              <div class="grid grid-cols-3 gap-2">
-                <button type="button" onclick="setSimSector('retail')" id="sim-btn-retail"
-                        class="sim-sector-btn py-2 px-3 rounded-[4px] border border-[#0A4D96] bg-[#0A4D96] text-white text-[12.5px] font-medium transition-colors">
-                  Retail
-                </button>
-                <button type="button" onclick="setSimSector('ecommerce')" id="sim-btn-ecommerce"
-                        class="sim-sector-btn py-2 px-3 rounded-[4px] border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] text-[12.5px] font-medium hover:border-[#0A4D96]/50 transition-colors">
-                  E-commerce
-                </button>
-                <button type="button" onclick="setSimSector('aviation')" id="sim-btn-aviation"
-                        class="sim-sector-btn py-2 px-3 rounded-[4px] border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] text-[12.5px] font-medium hover:border-[#0A4D96]/50 transition-colors">
-                  Aviation
-                </button>
-              </div>
-            </div>
-
-            <!-- Primary Volume Slider -->
-            <div class="pt-2 border-t border-[#DDE4EE]">
-              <div class="flex items-center justify-between mb-2">
-                <label for="sim-volume" id="sim-volume-label" class="text-[13px] font-medium text-[#0A1324]">
-                  Annual Retail Revenue / GMV (USD)
-                </label>
-                <span id="sim-volume-display" class="font-mono text-[13px] font-semibold text-[#07264D] bg-[#F3F6FA] px-2.5 py-0.5 rounded-[4px] border border-[#DDE4EE] tabular-nums">
-                  $250M
-                </span>
-              </div>
-              <input type="range" id="sim-volume" min="50" max="2000" step="25" value="250" oninput="updateSimulator()" class="swiss-slider" />
-              <div class="flex justify-between text-[10.5px] font-mono text-[#8796AB] mt-1.5">
-                <span id="sim-vol-min">$50M</span>
-                <span id="sim-vol-mid">$1.0B</span>
-                <span id="sim-vol-max">$2.0B+</span>
-              </div>
-            </div>
-
-            <!-- Secondary Operational Complexity Slider -->
-            <div class="pt-2 border-t border-[#DDE4EE]">
-              <div class="flex items-center justify-between mb-2">
-                <label for="sim-nodes" id="sim-nodes-label" class="text-[13px] font-medium text-[#0A1324]">
-                  Active Store &amp; Warehouse Nodes
-                </label>
-                <span id="sim-nodes-display" class="font-mono text-[13px] font-semibold text-[#07264D] bg-[#F3F6FA] px-2.5 py-0.5 rounded-[4px] border border-[#DDE4EE] tabular-nums">
-                  85 Locations
-                </span>
-              </div>
-              <input type="range" id="sim-nodes" min="10" max="500" step="5" value="85" oninput="updateSimulator()" class="swiss-slider" />
-              <div class="flex justify-between text-[10.5px] font-mono text-[#8796AB] mt-1.5">
-                <span id="sim-node-min">10 Nodes</span>
-                <span id="sim-node-mid">250 Nodes</span>
-                <span id="sim-node-max">500+ Nodes</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Footnote -->
-          <div class="pt-4 border-t border-[#DDE4EE] flex items-center justify-between text-[11.5px] text-[#4B5B73]">
-            <span>Model calibrated on GCC enterprise benchmarks</span>
-            <span class="font-mono text-[#0A1324]">CONFIDENCE: 94%</span>
-          </div>
-        </div>
-
-        <!-- Right Output Telemetry Card (#FFFFFF) -->
-        <div class="lg:col-span-6 bg-white border border-[#DDE4EE] rounded-[6px] p-5 sm:p-6 flex flex-col justify-between space-y-6">
-          <div>
-            <div class="flex items-center justify-between pb-4 border-b border-[#DDE4EE]">
-              <div>
-                <div class="eyebrow">PROJECTED ANNUALIZED OUTCOME</div>
-                <div id="sim-output-subtitle" class="text-[15px] font-semibold text-[#0A1324] mt-0.5">
-                  Retail Omnichannel &amp; Inventory Optimization
-                </div>
-              </div>
-              <span class="px-2 py-0.5 rounded-[4px] bg-[#0D9488]/10 text-[#0D9488] font-mono text-[11px] font-medium">
-                VALIDATED MODEL
-              </span>
-            </div>
-
-            <!-- 3 Primary Projected KPI Readouts -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mt-5">
-              <div class="p-3.5 rounded-[5px] bg-[#F8FAFC] border border-[#DDE4EE]">
-                <div id="sim-savings-eyebrow" class="eyebrow">ANNUAL MARGIN &amp; OPEX IMPACT</div>
-                <div id="sim-savings" class="font-display text-[22px] sm:text-[24px] font-semibold text-[#0A4D96] mt-1.5 tabular-nums">
-                  $6.45M
-                </div>
-                <div id="sim-savings-desc" class="text-[11px] text-[#0D9488] font-mono mt-1">▲ AuraDrop Net Lift</div>
-              </div>
-
-              <div class="p-3.5 rounded-[5px] bg-[#F8FAFC] border border-[#DDE4EE]">
-                <div id="sim-eff-eyebrow" class="eyebrow">PRIMARY SOLUTION GAIN</div>
-                <div id="sim-efficiency" class="font-display text-[22px] sm:text-[24px] font-semibold text-[#0A1324] mt-1.5 tabular-nums">
-                  +28.4%
-                </div>
-                <div id="sim-eff-desc" class="text-[11px] text-[#4B5B73] mt-1">First-Week Sell-Through</div>
-              </div>
-
-              <div class="p-3.5 rounded-[5px] bg-[#F8FAFC] border border-[#DDE4EE]">
-                <div id="sim-lat-eyebrow" class="eyebrow">EXECUTION VELOCITY</div>
-                <div id="sim-latency" class="font-display text-[22px] sm:text-[24px] font-semibold text-[#07264D] mt-1.5 tabular-nums">
-                  1.2 secs
-                </div>
-                <div id="sim-lat-desc" class="text-[11px] text-[#0D9488] font-mono mt-1">✓ Store Allocation Sync</div>
-              </div>
-            </div>
-
-            <!-- Visual Comparison Bars -->
-            <div class="mt-5 space-y-3 pt-4 border-t border-[#DDE4EE]">
-              <div>
-                <div class="flex justify-between text-[12px] mb-1">
-                  <span id="sim-bar-base-title" class="text-[#4B5B73]">Legacy Manual Allocation (Baseline)</span>
-                  <span class="font-mono text-[#07264D] font-medium tabular-nums" id="sim-bar-base-label">58.0% Sell-Through</span>
-                </div>
-                <div class="w-full h-2.5 bg-[#F3F6FA] rounded-[2px] overflow-hidden border border-[#DDE4EE]">
-                  <div id="sim-bar-base" class="h-full bg-[#07264D] metric-bar" style="width: 58%"></div>
-                </div>
-              </div>
-
-              <div>
-                <div class="flex justify-between text-[12px] mb-1">
-                  <span id="sim-bar-opt-title" class="text-[#0A1324] font-medium">AuraDrop Predictive Store Allocation</span>
-                  <span class="font-mono text-[#0A4D96] font-semibold tabular-nums" id="sim-bar-opt-label">86.4% Sell-Through (+28.4%)</span>
-                </div>
-                <div class="w-full h-2.5 bg-[#F3F6FA] rounded-[2px] overflow-hidden border border-[#DDE4EE]">
-                  <div id="sim-bar-opt" class="h-full bg-[#0A4D96] metric-bar" style="width: 86%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Action Trigger -->
-          <div class="pt-4 border-t border-[#DDE4EE] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div class="text-[12px] text-[#4B5B73]">
-              Export a tailored technical roadmap based on these parameters.
-            </div>
-            <button onclick="requestSimulatorBrief()"
-                    class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-[5px] bg-[#030A16] hover:bg-[#07264D] text-white text-[12.5px] font-medium transition-colors shrink-0">
-              <span>Export Scenario to Consultation</span>
-              <i data-lucide="file-text" class="w-3.5 h-3.5 text-[#3898EC]"></i>
-            </button>
-          </div>
-        </div>
+      <!-- Subtle Swiss-Grid Perimeter Hairline & Brand Badge -->
+      <div class="pointer-events-none absolute inset-0 border-y border-white/10"></div>
+      <div class="pointer-events-none absolute top-4 left-4 sm:top-6 sm:left-8 flex items-center gap-2.5 px-3 py-1.5 rounded-[4px] bg-[#030A16]/80 backdrop-blur-sm border border-white/15">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#3898EC]"></span>
+        <span class="font-mono text-[10.5px] font-medium tracking-[0.075em] text-white/90 uppercase">
+          teamX • EXECUTIVE BRIEFING FILM • DUBAI, UAE
+        </span>
       </div>
     </div>
   </section>
@@ -1096,15 +812,20 @@
           <p class="text-[13px] text-white/75">
             IT Services and IT Consulting • Dubai Headquarters
           </p>
-          <div class="pt-1 flex flex-wrap items-center gap-2.5">
+          <div class="pt-1 flex items-center gap-2">
             <button onclick="openConsultationModal('General Enterprise Inquiry')"
-                    class="px-3.5 py-1.5 rounded-[4px] bg-[#0A4D96] hover:bg-[#1B75D0] text-white text-[12.5px] font-medium transition-colors">
+                    class="px-3.5 py-2 rounded-[4px] bg-[#0A4D96] hover:bg-[#1B75D0] text-white text-[12.5px] font-medium transition-colors">
               Initiate Engagement
             </button>
             <a href="https://www.linkedin.com/company/teamenterprise" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[4px] bg-white/10 border border-white/15 hover:bg-white/15 text-[12.5px] font-medium text-white transition-colors">
-              <span>LinkedIn Official</span>
-              <i data-lucide="external-link" class="w-3 h-3 text-[#3898EC]"></i>
+               aria-label="teamX LinkedIn"
+               class="inline-flex items-center justify-center w-9 h-9 rounded-[4px] bg-white/10 border border-white/15 hover:bg-white/15 text-white transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="https://medium.com/@dixonmelitt" target="_blank" rel="noopener noreferrer"
+               aria-label="teamX Medium Articles"
+               class="inline-flex items-center justify-center w-9 h-9 rounded-[4px] bg-white/10 border border-white/15 hover:bg-white/15 text-white transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
             </a>
           </div>
         </div>
@@ -1347,12 +1068,22 @@
     };
 
     let currentVertical = 'retail';
-    let currentSimSector = 'retail';
+
+    function syncHeroPills(sector) {
+      document.querySelectorAll('.hero-pill').forEach(pill => {
+        if (pill.dataset.sector === sector) {
+          pill.className = 'hero-pill px-3 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#0A4D96] bg-[#0A4D96] text-white transition-colors';
+        } else {
+          pill.className = 'hero-pill px-3 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] hover:border-[#0A4D96]/50 transition-colors';
+        }
+      });
+    }
 
     // Render Single Vertical
     function selectVertical(key) {
       if (!VERTICAL_DATA[key]) key = 'retail';
       currentVertical = key;
+      syncHeroPills(key);
 
       // Update Sidebar Active Styling
       document.querySelectorAll('.vertical-nav-btn').forEach(btn => {
@@ -1455,202 +1186,11 @@
 
     // Jump from Hero Pills or Footer directly to Verticals Workspace
     function jumpToVertical(sector) {
-      document.querySelectorAll('.hero-pill').forEach(pill => {
-        if (pill.dataset.sector === sector) {
-          pill.className = 'hero-pill px-3 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#0A4D96] bg-[#0A4D96] text-white transition-colors';
-        } else {
-          pill.className = 'hero-pill px-3 py-1.5 rounded-[4px] text-[12.5px] font-medium border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] hover:border-[#0A4D96]/50 transition-colors';
-        }
-      });
-
       selectVertical(sector);
       const section = document.getElementById('verticals');
       if (section) {
         section.scrollIntoView({ behavior: 'smooth' });
       }
-    }
-
-    // =====================================================================
-    // IMPACT AT SCALE SIMULATOR LOGIC (ALIGNED TO AURADROP & HIVEDOCS)
-    // =====================================================================
-    const SIM_CONFIG = {
-      retail: {
-        subtitle: 'AuraDrop Predictive Store Allocation & VIP Clienteling',
-        volLabel: 'Annual Retail Revenue / GMV (USD)',
-        volMin: '$50M', volMid: '$1.0B', volMax: '$2.0B+',
-        volSliderMin: 50, volSliderMax: 2000, volSliderStep: 25, volSliderDefault: 250,
-        nodeLabel: 'Active Retail Store & Branch Nodes',
-        nodeUnit: 'Stores',
-        nodeMin: '10 Stores', nodeMid: '250 Stores', nodeMax: '500+ Stores',
-        nodeSliderMin: 10, nodeSliderMax: 500, nodeSliderStep: 5, nodeSliderDefault: 85,
-        savingsEyebrow: 'ANNUAL MARGIN & SELL-THROUGH LIFT',
-        savingsDesc: '▲ AuraDrop Allocation Gain',
-        effEyebrow: 'FIRST-WEEK SELL-THROUGH',
-        effDesc: 'vs. 58.0% Manual Baseline',
-        latEyebrow: 'STORE ALLOCATION SYNC',
-        latency: '1.2 secs',
-        latDesc: '✓ Real-Time POS Mesh',
-        barBaseTitle: 'Manual Merchandising Allocation (Baseline)',
-        barOptTitle: 'AuraDrop Predictive Store Allocation',
-        baseRatePct: 58.0,
-        baseGainPct: 28.4,
-        barUnit: '% Sell-Through'
-      },
-      ecommerce: {
-        subtitle: 'AuraDrop Drop Orchestration & Dark-Store Routing',
-        volLabel: 'Annual Digital & Drop GMV (USD)',
-        volMin: '$50M', volMid: '$1.0B', volMax: '$2.0B+',
-        volSliderMin: 50, volSliderMax: 2000, volSliderStep: 25, volSliderDefault: 300,
-        nodeLabel: 'Peak Concurrent Drop Sessions (Thousands)',
-        nodeUnit: 'k Sessions',
-        nodeMin: '10k/drop', nodeMid: '250k/drop', nodeMax: '500k+/drop',
-        nodeSliderMin: 10, nodeSliderMax: 500, nodeSliderStep: 5, nodeSliderDefault: 120,
-        savingsEyebrow: 'RECOVERED DROP GMV & SLA SAVINGS',
-        savingsDesc: '▲ Checkout & Routing Lift',
-        effEyebrow: 'DROP CHECKOUT COMPLETION',
-        effDesc: 'vs. 41.2% Legacy Queue',
-        latEyebrow: 'EDGE INFERENCE LATENCY',
-        latency: '38ms p99',
-        latDesc: '✓ Zero-Collision Reserve',
-        barBaseTitle: 'Standard Queue & Split-Shipment Routing',
-        barOptTitle: 'AuraDrop Release & Dark-Store Routing',
-        baseRatePct: 41.2,
-        baseGainPct: 24.6,
-        barUnit: '% Completion'
-      },
-      aviation: {
-        subtitle: 'Veehive HiveDocs MRO & Customs Document Intelligence',
-        volLabel: 'Monthly Inbound Aviation Shipments (AWB / BOE)',
-        volMin: '300/mo', volMid: '2,500/mo', volMax: '5,000+/mo',
-        volSliderMin: 300, volSliderMax: 5000, volSliderStep: 50, volSliderDefault: 930,
-        nodeLabel: 'Avg. Pages & Compliance Docs per Shipment',
-        nodeUnit: 'Docs/Shipment',
-        nodeMin: '2 Docs', nodeMid: '6 Docs', nodeMax: '12+ Docs',
-        nodeSliderMin: 2, nodeSliderMax: 12, nodeSliderStep: 1, nodeSliderDefault: 5,
-        savingsEyebrow: 'ANNUAL MANUAL KEYING & DEMURRAGE SAVED',
-        savingsDesc: '▲ Straight-Through ERP Post',
-        effEyebrow: 'MANUAL RE-KEYING CUT',
-        effDesc: '88% Auto-Validated Fields',
-        latEyebrow: 'CUSTOMS & PART INTAKE',
-        latency: '18 mins',
-        latDesc: '✓ Down from 4.5 hrs',
-        barBaseTitle: 'Manual Paperwork Keying & Customs Intake',
-        barOptTitle: 'HiveDocs OCR + Human-in-the-Loop QA',
-        baseRatePct: 12.0,
-        baseGainPct: 88.0,
-        barUnit: '% Auto-Extracted'
-      }
-    };
-
-    function setSimSector(sector) {
-      currentSimSector = sector;
-      const cfg = SIM_CONFIG[sector];
-
-      ['retail', 'ecommerce', 'aviation'].forEach(s => {
-        const btn = document.getElementById(`sim-btn-${s}`);
-        if (s === sector) {
-          btn.className = 'sim-sector-btn py-2 px-3 rounded-[4px] border border-[#0A4D96] bg-[#0A4D96] text-white text-[12.5px] font-medium transition-colors';
-        } else {
-          btn.className = 'sim-sector-btn py-2 px-3 rounded-[4px] border border-[#DDE4EE] bg-[#F8FAFC] text-[#0A1324] text-[12.5px] font-medium hover:border-[#0A4D96]/50 transition-colors';
-        }
-      });
-
-      const volSlider = document.getElementById('sim-volume');
-      volSlider.min = cfg.volSliderMin;
-      volSlider.max = cfg.volSliderMax;
-      volSlider.step = cfg.volSliderStep;
-      volSlider.value = cfg.volSliderDefault;
-
-      const nodeSlider = document.getElementById('sim-nodes');
-      nodeSlider.min = cfg.nodeSliderMin;
-      nodeSlider.max = cfg.nodeSliderMax;
-      nodeSlider.step = cfg.nodeSliderStep;
-      nodeSlider.value = cfg.nodeSliderDefault;
-
-      document.getElementById('sim-volume-label').textContent = cfg.volLabel;
-      document.getElementById('sim-vol-min').textContent = cfg.volMin;
-      document.getElementById('sim-vol-mid').textContent = cfg.volMid;
-      document.getElementById('sim-vol-max').textContent = cfg.volMax;
-
-      document.getElementById('sim-nodes-label').textContent = cfg.nodeLabel;
-      document.getElementById('sim-node-min').textContent = cfg.nodeMin;
-      document.getElementById('sim-node-mid').textContent = cfg.nodeMid;
-      document.getElementById('sim-node-max').textContent = cfg.nodeMax;
-
-      document.getElementById('sim-output-subtitle').textContent = cfg.subtitle;
-      document.getElementById('sim-savings-eyebrow').textContent = cfg.savingsEyebrow;
-      document.getElementById('sim-savings-desc').textContent = cfg.savingsDesc;
-      document.getElementById('sim-eff-eyebrow').textContent = cfg.effEyebrow;
-      document.getElementById('sim-eff-desc').textContent = cfg.effDesc;
-      document.getElementById('sim-lat-eyebrow').textContent = cfg.latEyebrow;
-      document.getElementById('sim-latency').textContent = cfg.latency;
-      document.getElementById('sim-lat-desc').textContent = cfg.latDesc;
-      document.getElementById('sim-bar-base-title').textContent = cfg.barBaseTitle;
-      document.getElementById('sim-bar-opt-title').textContent = cfg.barOptTitle;
-
-      updateSimulator();
-    }
-
-    function updateSimulator() {
-      const cfg = SIM_CONFIG[currentSimSector];
-      const vol = parseFloat(document.getElementById('sim-volume').value);
-      const nodes = parseFloat(document.getElementById('sim-nodes').value);
-
-      if (currentSimSector === 'aviation') {
-        document.getElementById('sim-volume-display').textContent = `${vol.toLocaleString()} Shipments/mo`;
-        document.getElementById('sim-nodes-display').textContent = `${nodes} ${cfg.nodeUnit}`;
-
-        const annualDocs = vol * nodes * 12;
-        const annualSavingsK = (annualDocs * 9.8) / 1000;
-        const savingsFormatted = annualSavingsK >= 1000
-          ? `$${(annualSavingsK / 1000).toFixed(2)}M`
-          : `$${Math.round(annualSavingsK).toLocaleString()}K`;
-
-        const autoRate = Math.min(96.5, cfg.baseGainPct + ((vol - 930) / 4070) * 4.5 + ((nodes - 5) / 7) * 2.5);
-        document.getElementById('sim-savings').textContent = savingsFormatted;
-        document.getElementById('sim-efficiency').textContent = `-${autoRate.toFixed(1)}%`;
-
-        document.getElementById('sim-bar-base').style.width = `${cfg.baseRatePct}%`;
-        document.getElementById('sim-bar-base-label').textContent = `${cfg.baseRatePct.toFixed(1)}${cfg.barUnit}`;
-
-        document.getElementById('sim-bar-opt').style.width = `${autoRate}%`;
-        document.getElementById('sim-bar-opt-label').textContent = `${autoRate.toFixed(1)}${cfg.barUnit} (+${(autoRate - cfg.baseRatePct).toFixed(1)}%)`;
-      } else {
-        const volFormatted = vol >= 1000 ? `$${(vol / 1000).toFixed(2)}B` : `$${vol}M`;
-        document.getElementById('sim-volume-display').textContent = volFormatted;
-        document.getElementById('sim-nodes-display').textContent = `${nodes} ${cfg.nodeUnit}`;
-
-        const rate = currentSimSector === 'retail' ? 0.0265 : 0.0295;
-        const annualSavingsM = (vol * rate) + (nodes / 500) * (vol * 0.0085);
-        const savingsFormatted = annualSavingsM >= 100
-          ? `$${annualSavingsM.toFixed(0)}M`
-          : `$${annualSavingsM.toFixed(2)}M`;
-
-        const scaleBonus = (nodes / 500) * 3.8 + (vol / 2000) * 2.4;
-        const liftPct = cfg.baseGainPct + scaleBonus;
-        const optimizedTotalPct = Math.min(95.0, cfg.baseRatePct + liftPct);
-
-        document.getElementById('sim-savings').textContent = savingsFormatted;
-        document.getElementById('sim-efficiency').textContent = `+${liftPct.toFixed(1)}%`;
-
-        document.getElementById('sim-bar-base').style.width = `${cfg.baseRatePct}%`;
-        document.getElementById('sim-bar-base-label').textContent = `${cfg.baseRatePct.toFixed(1)}${cfg.barUnit}`;
-
-        document.getElementById('sim-bar-opt').style.width = `${optimizedTotalPct}%`;
-        document.getElementById('sim-bar-opt-label').textContent = `${optimizedTotalPct.toFixed(1)}${cfg.barUnit} (+${liftPct.toFixed(1)}%)`;
-      }
-    }
-
-    function requestSimulatorBrief() {
-      const volDisplay = document.getElementById('sim-volume-display').textContent;
-      const nodesDisplay = document.getElementById('sim-nodes-display').textContent;
-      const savingsDisplay = document.getElementById('sim-savings').textContent;
-      const effDisplay = document.getElementById('sim-efficiency').textContent;
-      const sectorName = currentSimSector.charAt(0).toUpperCase() + currentSimSector.slice(1);
-      const solutionTag = currentSimSector === 'aviation' ? 'HiveDocs' : 'AuraDrop';
-
-      const contextText = `SIMULATOR SNAPSHOT (${solutionTag}): ${sectorName} | Scale: ${volDisplay} (${nodesDisplay}) | Impact: ${savingsDisplay}/yr (${effDisplay})`;
-      openConsultationModal(`Custom ${solutionTag} Architecture Brief`, contextText, sectorName);
     }
 
     // =====================================================================
@@ -1742,10 +1282,9 @@
       window.open(whatsappHref, '_blank', 'noopener,noreferrer');
     }
 
-    // Initialize default workspace and simulator on load
+    // Initialize default workspace on load
     window.addEventListener('DOMContentLoaded', () => {
       selectVertical('retail');
-      updateSimulator();
       if (window.lucide) {
         lucide.createIcons();
       }
